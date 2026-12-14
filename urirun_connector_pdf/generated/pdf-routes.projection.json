@@ -1,0 +1,50 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:e8ce5fddf920c326789e0729cc30bd778551edaa403a38b6b3b7b167911d879d",
+      "effects": [
+        "write"
+      ],
+      "id": "pdf://html/command/render",
+      "scheme": "pdf",
+      "source_id": "PDF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_pdf/connector.manifest.json",
+      "uri": "pdf://html/command/render"
+    },
+    {
+      "content_sha256": "sha256:e8ce5fddf920c326789e0729cc30bd778551edaa403a38b6b3b7b167911d879d",
+      "effects": [
+        "write"
+      ],
+      "id": "pdf://markdown/command/render",
+      "scheme": "pdf",
+      "source_id": "PDF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_pdf/connector.manifest.json",
+      "uri": "pdf://markdown/command/render"
+    },
+    {
+      "content_sha256": "sha256:e8ce5fddf920c326789e0729cc30bd778551edaa403a38b6b3b7b167911d879d",
+      "effects": [
+        "read"
+      ],
+      "id": "pdf://pdf/query/info",
+      "scheme": "pdf",
+      "source_id": "PDF_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_pdf/connector.manifest.json",
+      "uri": "pdf://pdf/query/info"
+    }
+  ],
+  "entry_count": 3,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "PDF_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_pdf/connector.registry.policy",
+  "spec_sha256": "sha256:cdc006b44500e86797e2e9b569f376246aff645b4ecfee6d231bebd4c3ec81a3",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
